@@ -29,6 +29,7 @@ After the learning procedure is complete, the user can establish a Bluetooth con
 SW Development Tools:
 * MCUXpresso IDE 10.3.0_2200
 * MIT App Inventor 2
+* [Android App](https://github.com/djaenicke/Shady-Logic/tree/master/android_app)
 
 Embedded OS and drivers:
 * Amazon FreeRTOS 10.0.1
