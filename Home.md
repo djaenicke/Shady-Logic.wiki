@@ -20,7 +20,7 @@ After the learning procedure is complete, the user can establish a Bluetooth con
 
 ## Demos
 * [Hardware Overview](https://drive.google.com/file/d/1Pl5ZU0QXA5TwYhonyju3YVoB7ffx8Qdl/view?usp=sharing)
-* [Operation Overview](https://drive.google.com/file/d/1aqwCkUpbQinmsfTvMtJ2hI0YDE2pK1am/view?usp=sharing)
+* [Operation Overview](https://drive.google.com/file/d/1FMXgsRELoRkwYGSkt0EKgP6UiWhwcKRR/view?usp=sharing)
 * [Automatic Mode](https://drive.google.com/file/d/14hWxQRYpRC2tN-TKnY7g3wvX9wDQmrWM/view?usp=sharing)
 * [Bye-bye!](https://drive.google.com/file/d/1iSltVXq4n4zcCnJFg8u7Fc5BQ7wagvSc/view?usp=sharing)
 
