@@ -19,10 +19,10 @@ The system initializes into the position learning mode. In position learning mod
 After the learning procedure is complete, the user can establish a Bluetooth connection with their Android device to manually control the blinds. In manual control, the blinds state is boolean. i.e. fully open or fully closed. If automatic control is desired, the user must enter manual control mode via the Android app. In this mode, the blind's position is proportional to the amount of light being sensed by the light sensor.
 
 ## Demos
-[Hardware Overview](https://drive.google.com/file/d/1Pl5ZU0QXA5TwYhonyju3YVoB7ffx8Qdl/view?usp=sharing)
-[Operation Overview](https://drive.google.com/file/d/1aqwCkUpbQinmsfTvMtJ2hI0YDE2pK1am/view?usp=sharing)
-[Automatic Mode](https://drive.google.com/file/d/14hWxQRYpRC2tN-TKnY7g3wvX9wDQmrWM/view?usp=sharing)
-[Bye-bye!](https://drive.google.com/file/d/1iSltVXq4n4zcCnJFg8u7Fc5BQ7wagvSc/view?usp=sharing)
+* [Hardware Overview](https://drive.google.com/file/d/1Pl5ZU0QXA5TwYhonyju3YVoB7ffx8Qdl/view?usp=sharing)
+* [Operation Overview](https://drive.google.com/file/d/1aqwCkUpbQinmsfTvMtJ2hI0YDE2pK1am/view?usp=sharing)
+* [Automatic Mode](https://drive.google.com/file/d/14hWxQRYpRC2tN-TKnY7g3wvX9wDQmrWM/view?usp=sharing)
+* [Bye-bye!](https://drive.google.com/file/d/1iSltVXq4n4zcCnJFg8u7Fc5BQ7wagvSc/view?usp=sharing)
 
 ## Components
 ### SW
